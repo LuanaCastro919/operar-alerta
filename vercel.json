@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "web/dist",
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://SEU-BACKEND.onrender.com/api/:path*" },
+    { "source": "/materiais/:path*", "destination": "https://SEU-BACKEND.onrender.com/materiais/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

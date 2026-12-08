@@ -1,0 +1,2 @@
+Coloque aqui o PDF da cartilha e materiais complementares (PDF, DOCX, PPTX, XLSX, ZIP).
+Os arquivos desta pasta aparecem automaticamente na página "Cartilha" do site e da plataforma.

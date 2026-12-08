@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: operar-alerta-api
+    runtime: node
+    plan: free
+    buildCommand: echo "frontend já compilado em web/dist"
+    startCommand: node --disable-warning=ExperimentalWarning server/index.mjs
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: SEED_DEMO
+        value: "true"
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: TRUST_PROXY
+        value: "true"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ALLOWED_ORIGINS
+        sync: false   # preencha com seu-projeto.vercel.app

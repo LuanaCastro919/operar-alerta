@@ -1,0 +1,29 @@
+{
+  "name": "operar-alerta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OPERAR ALERTA \u2014 plataforma web de gest\u00e3o preventiva de riscos psicossociais na constru\u00e7\u00e3o civil",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node --disable-warning=ExperimentalWarning server/index.mjs",
+    "dev": "node scripts/build.mjs --watch & node --watch --disable-warning=ExperimentalWarning server/index.mjs",
+    "seed": "node --disable-warning=ExperimentalWarning server/seed.mjs --reset",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit -p web/tsconfig.json"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
